@@ -1,0 +1,25 @@
+
+Found a 'test' script in the Anchor.toml. Running it as a test suite!
+
+Running test suite: "/home/claude/citas/Anchor.toml"
+
+
+
+  agenda_citas
+    ✔ crea el negocio (179ms)
+    ✔ agrega un servicio (407ms)
+    ✔ rechaza un servicio con duracion invalida
+    ✔ agenda una cita en el futuro (392ms)
+    ✔ rechaza agendar en el pasado
+    ✔ RETO: reagenda una cita con anticipacion (397ms)
+    ✔ RETO: rechaza reagendar al mismo horario
+    ✔ RETO: rechaza cancelar con menos de 1 hora de anticipacion (405ms)
+    ✔ RETO: cancela con anticipacion suficiente (404ms)
+    ✔ no permite agendar en un servicio desactivado (812ms)
+    ✔ otra wallet no puede cancelar citas del negocio
+    ✔ no permite eliminar una cita que sigue agendada
+    ✔ completa una cita y luego la elimina (800ms)
+
+
+  13 passing (4s)
+

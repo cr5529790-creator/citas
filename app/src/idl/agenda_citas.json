@@ -1,0 +1,503 @@
+{
+  "address": "Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ",
+  "metadata": {
+    "name": "agenda_citas",
+    "version": "0.1.0",
+    "spec": "0.1.0"
+  },
+  "instructions": [
+    {
+      "name": "agendar_cita",
+      "discriminator": [
+        206,
+        98,
+        152,
+        120,
+        201,
+        69,
+        13,
+        16
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "negocio",
+          "writable": true
+        },
+        {
+          "name": "servicio"
+        },
+        {
+          "name": "cita",
+          "writable": true
+        },
+        {
+          "name": "system_program"
+        }
+      ],
+      "args": [
+        {
+          "name": "cliente",
+          "type": "string"
+        },
+        {
+          "name": "inicio",
+          "type": "i64"
+        }
+      ]
+    },
+    {
+      "name": "agregar_servicio",
+      "discriminator": [
+        156,
+        1,
+        76,
+        56,
+        108,
+        53,
+        226,
+        150
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "negocio",
+          "writable": true
+        },
+        {
+          "name": "servicio",
+          "writable": true
+        },
+        {
+          "name": "system_program"
+        }
+      ],
+      "args": [
+        {
+          "name": "nombre",
+          "type": "string"
+        },
+        {
+          "name": "precio",
+          "type": "u64"
+        },
+        {
+          "name": "duracion_min",
+          "type": "u16"
+        }
+      ]
+    },
+    {
+      "name": "cambiar_estado_servicio",
+      "discriminator": [
+        104,
+        110,
+        150,
+        104,
+        124,
+        246,
+        117,
+        38
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "signer": true
+        },
+        {
+          "name": "negocio"
+        },
+        {
+          "name": "servicio",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "activo",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "cancelar_cita",
+      "discriminator": [
+        27,
+        131,
+        119,
+        71,
+        240,
+        41,
+        236,
+        253
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "signer": true
+        },
+        {
+          "name": "negocio"
+        },
+        {
+          "name": "cita",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "completar_cita",
+      "discriminator": [
+        97,
+        156,
+        169,
+        199,
+        224,
+        214,
+        192,
+        93
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "signer": true
+        },
+        {
+          "name": "negocio"
+        },
+        {
+          "name": "cita",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "crear_negocio",
+      "discriminator": [
+        88,
+        210,
+        239,
+        86,
+        213,
+        147,
+        231,
+        160
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "negocio",
+          "writable": true
+        },
+        {
+          "name": "system_program"
+        }
+      ],
+      "args": [
+        {
+          "name": "nombre",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "eliminar_cita",
+      "discriminator": [
+        49,
+        172,
+        222,
+        195,
+        156,
+        209,
+        9,
+        196
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "negocio"
+        },
+        {
+          "name": "cita",
+          "writable": true
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "reagendar_cita",
+      "discriminator": [
+        205,
+        231,
+        31,
+        46,
+        51,
+        124,
+        26,
+        91
+      ],
+      "accounts": [
+        {
+          "name": "owner",
+          "signer": true
+        },
+        {
+          "name": "negocio"
+        },
+        {
+          "name": "cita",
+          "writable": true
+        }
+      ],
+      "args": [
+        {
+          "name": "nuevo_inicio",
+          "type": "i64"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Cita",
+      "discriminator": [
+        55,
+        159,
+        99,
+        5,
+        185,
+        12,
+        2,
+        37
+      ]
+    },
+    {
+      "name": "Negocio",
+      "discriminator": [
+        79,
+        94,
+        166,
+        244,
+        133,
+        125,
+        169,
+        197
+      ]
+    },
+    {
+      "name": "Servicio",
+      "discriminator": [
+        60,
+        97,
+        215,
+        58,
+        85,
+        67,
+        251,
+        152
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "CitaReagendada",
+      "discriminator": [
+        138,
+        11,
+        113,
+        89,
+        5,
+        8,
+        234,
+        251
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "NombreInvalido",
+      "msg": "El nombre debe tener entre 1 y 32 caracteres"
+    },
+    {
+      "code": 6001,
+      "name": "PrecioInvalido",
+      "msg": "El precio debe ser mayor a cero"
+    },
+    {
+      "code": 6002,
+      "name": "DuracionInvalida",
+      "msg": "La duracion debe estar entre 10 y 480 minutos"
+    },
+    {
+      "code": 6003,
+      "name": "ServicioInactivo",
+      "msg": "El servicio no esta activo"
+    },
+    {
+      "code": 6004,
+      "name": "FechaEnPasado",
+      "msg": "La fecha de la cita ya paso"
+    },
+    {
+      "code": 6005,
+      "name": "CitaNoActiva",
+      "msg": "La cita no esta activa"
+    },
+    {
+      "code": 6006,
+      "name": "SinAnticipacion",
+      "msg": "Se necesita al menos 1 hora de anticipacion para cancelar o reagendar"
+    },
+    {
+      "code": 6007,
+      "name": "MismoHorario",
+      "msg": "El nuevo horario es igual al actual"
+    },
+    {
+      "code": 6008,
+      "name": "CitaActiva",
+      "msg": "No se puede eliminar una cita que sigue agendada"
+    }
+  ],
+  "types": [
+    {
+      "name": "Cita",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "negocio",
+            "type": "pubkey"
+          },
+          {
+            "name": "servicio",
+            "type": "pubkey"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "cliente",
+            "type": "string"
+          },
+          {
+            "name": "inicio",
+            "type": "i64"
+          },
+          {
+            "name": "estado",
+            "type": "u8"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CitaReagendada",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "cita",
+            "type": "pubkey"
+          },
+          {
+            "name": "anterior",
+            "type": "i64"
+          },
+          {
+            "name": "nuevo",
+            "type": "i64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Negocio",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "owner",
+            "type": "pubkey"
+          },
+          {
+            "name": "nombre",
+            "type": "string"
+          },
+          {
+            "name": "num_servicios",
+            "type": "u64"
+          },
+          {
+            "name": "num_citas",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Servicio",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "negocio",
+            "type": "pubkey"
+          },
+          {
+            "name": "id",
+            "type": "u64"
+          },
+          {
+            "name": "nombre",
+            "type": "string"
+          },
+          {
+            "name": "precio",
+            "type": "u64"
+          },
+          {
+            "name": "duracion_min",
+            "type": "u16"
+          },
+          {
+            "name": "activo",
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}
