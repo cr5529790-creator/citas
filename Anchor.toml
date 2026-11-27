@@ -5,10 +5,10 @@ resolution = false
 skip-lint = false
 
 [programs.devnet]
-agenda_citas = "Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ"
+agenda_citas = "6bBqqm91p6gSWB5bdRUTHwG4UFJ6f6AcWu5k1gVKjHDS"
 
 [programs.localnet]
-agenda_citas = "Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ"
+agenda_citas = "6bBqqm91p6gSWB5bdRUTHwG4UFJ6f6AcWu5k1gVKjHDS"
 
 [registry]
 url = "https://api.apr.dev"

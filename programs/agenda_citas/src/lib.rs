@@ -1,6 +1,6 @@
 use anchor_lang::prelude::*;
 
-declare_id!("Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ");
+declare_id!("6bBqqm91p6gSWB5bdRUTHwG4UFJ6f6AcWu5k1gVKjHDS");
 
 // Una cita solo se puede cancelar o reagendar con al menos 1 hora de anticipacion
 pub const ANTICIPACION_MIN: i64 = 60 * 60;

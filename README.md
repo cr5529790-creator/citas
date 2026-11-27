@@ -17,8 +17,8 @@ solo la wallet dueña del negocio puede modificar sus datos.
 
 ## Despliegue
 - Red: Devnet
-- Program ID: `[PROGRAM ID DESPUÉS DE DESPLEGAR]`
-- Explorer: https://explorer.solana.com/address/[PROGRAM ID]?cluster=devnet
+- Program ID: `6bBqqm91p6gSWB5bdRUTHwG4UFJ6f6AcWu5k1gVKjHDS`
+- Explorer: https://explorer.solana.com/address/6bBqqm91p6gSWB5bdRUTHwG4UFJ6f6AcWu5k1gVKjHDS?cluster=devnet
 
 ## Cuentas (PDAs)
 | Cuenta | Seeds | Datos |
@@ -74,7 +74,7 @@ npm run dev        # http://localhost:5173
 
 ## Pruebas y evidencias
 - `anchor test`: 13 pruebas pasando (`docs/evidencias/anchor-test.txt`).
-- Transacción verificable en Devnet: [ENLACE A EXPLORER]
+- Transacción verificable en Devnet: Despliegue del programa: https://explorer.solana.com/tx/2mXiDZKzRYD26UU7dD9UKAGPV1oeB3mGsc5tqkD1AgKvRvH1rS8WQUgK6meGFJ8KJZDqSktHUvSfAX7Wwr4u1hE?cluster=devnet
 - Capturas: `docs/evidencias/`
 
 ## Uso de IA
