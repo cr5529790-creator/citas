@@ -1,0 +1,21 @@
+[toolchain]
+
+[features]
+resolution = false
+skip-lint = false
+
+[programs.devnet]
+agenda_citas = "Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ"
+
+[programs.localnet]
+agenda_citas = "Eab5t58yj1BqgSUj4dGC7Ha4dYzEHd4huQHysSkNmSPZ"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
