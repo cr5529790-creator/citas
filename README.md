@@ -4,7 +4,7 @@ Proyecto final del **Solana Engineering Track: Advanced** (WayLearn / Solana Fou
 
 ## Autora
 - Nombre para el certificado: Camila Rodríguez López
-- Correo de registro: [TU CORREO DE REGISTRO]
+- Correo de registro: cr5529790@gmail.com
 
 ## Ruta elegida
 Proyecto propio: agenda de citas para un negocio de servicios (estética, consultorio, barbería).
